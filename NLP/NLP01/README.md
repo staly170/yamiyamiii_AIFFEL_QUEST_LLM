@@ -1,6 +1,6 @@
 # AIFFEL Campus Online Code Peer Review Templete
 - 코더 : 이영미
-- 리뷰어 : 이의태
+- 리뷰어 : 이의태 
 
 
 # PRT(Peer Review Template)
